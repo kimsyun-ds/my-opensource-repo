@@ -1,2 +1,5 @@
-# my-opensource-repo
-My first open source repository
+# My Open Source Repository
+
+Name: Kim seoyun  
+University: Sejong University  
+Course: Introduction to Open Source Software
